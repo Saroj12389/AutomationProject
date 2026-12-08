@@ -26,8 +26,7 @@ describe('SauceDemo Login Tests', () => {
     cy.get('[data-test="password"]').type('Secret_Sauce'); // Invalid password
     cy.get('[data-test="login-button"]').click();
 
-    // Verify error message
-  cy.get('[data-test="error"]').should('be.visible').and('contain', 'Username and password do not match any user');
+    cy.get('[data-test="error"]').should('be.visible').and('contain', 'Username and password do not match any user');
 
     // Verify user remains on login page
     cy.url().should('not.include', '/inventory.html');
@@ -64,5 +63,4 @@ it('TC_LOGIN_004 - Verify login with locked-out user', () => {
   cy.url().should('not.include', '/inventory.html');
 
 });
-
 });
