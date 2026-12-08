@@ -14,7 +14,6 @@ describe('OrangeHRM-Demo Login Tests', () => {
     // Verify successful login, it may redirect to dashboard
     cy.url().should('include', '/dashboard');
     cy.get('.oxd-topbar-header').should('be.visible');
-    cy.wait(3000);
 
   });
 
@@ -33,5 +32,4 @@ describe('OrangeHRM-Demo Login Tests', () => {
     cy.url().should('not.include', '/dashboard');
 
   });
-
 });
