@@ -7,7 +7,7 @@ describe('SauceDemo Login Tests', () => {
 
     // wait for the network request
     cy.wait(1000);
-    cy.get('[data-test="username"]').type('problem_user'); // Valid username
+    cy.get('[data-test="username"]').type('standard_user'); // Valid username
     cy.get('[data-test="password"]').type('secret_sauce'); // Valid password
     cy.get('[data-test="login-button"]').click();
 
@@ -22,7 +22,7 @@ describe('SauceDemo Login Tests', () => {
 
     cy.visit('https://www.saucedemo.com/');
 
-    cy.get('[data-test="username"]').type('Problem_User'); // Invalid username
+    cy.get('[data-test="username"]').type('Standard_User'); // Invalid username
     cy.get('[data-test="password"]').type('Secret_Sauce'); // Invalid password
     cy.get('[data-test="login-button"]').click();
 
